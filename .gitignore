@@ -1,0 +1,12 @@
+# MLflow tracking, local only
+mlflow.db
+mlruns/
+
+# Local inputs and secrets
+.secrets/
+local/*
+!local/README.md
+
+# Python
+.venv/
+__pycache__/
