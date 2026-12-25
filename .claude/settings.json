@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(~/Documents/datasets/**)",
+      "Edit(~/Documents/datasets/**)",
+      "Bash(*Documents/datasets*)"
+    ]
+  }
+}
